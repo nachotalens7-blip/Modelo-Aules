@@ -1,0 +1,106 @@
+body{
+margin:0;
+font-family:Arial;
+background:#eee;
+}
+
+/* HEADER */
+
+header{
+background:white;
+padding:10px;
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+}
+
+nav a{
+margin:10px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+
+
+.hero{
+text-align:center;
+padding:40px;
+}
+
+.hero h1{
+font-size:50px;
+color:#666;
+}
+
+
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+padding:20px;
+max-width:1200px;
+margin:auto;
+}
+
+
+.box{
+height:120px;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+font-size:22px;
+font-weight:bold;
+
+/*los bordes cuadrados de los recuadros*/
+
+border-top-left-radius:20px;
+border-bottom-right-radius:20px;
+}
+
+/* COLORES */
+
+.infantil{ background:#f3a63b; }
+.primaria{ background:#8b70b6; }
+.eso{ background:#2d6f73; }
+.bachiller{ background:#b5d47a; }
+.fp{ background:#23a889; }
+.semi{ background:#e66d9e; }
+.adultos{ background:#b89fd4; }
+
+.ceed{
+background:#666;
+grid-column:span 2;
+}
+
+.especiales{ background:#59c6be; }
+.iseacv{ background:#d85858; }
+.profesorado{ background:#e24848; }
+.auto{ background:#4f78c4; }
+
+.docente{
+background:#6bc3d9;
+grid-column:span 2;
+}
+
+/*responsivo*/
+
+@media(max-width:800px){
+
+.grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:500px){
+
+.grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:35px;
+}
+
+}
